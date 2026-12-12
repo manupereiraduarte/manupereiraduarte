@@ -9,7 +9,7 @@ so this profile shows my own and university projects.
 
 ## Featured projects
 
-- **[Enviphy](LINK)**: ESP32 devices as verifiable physical oracles on Solana.
+- **[Enviphy](https://github.com/manupereiraduarte/enviphy)**: ESP32 devices as verifiable physical oracles on Solana.
   Anchor program with 5 instructions, 40 integration tests, Next.js frontend with wallet connection.
 - **Asanas** (private repo): iOS yoga app with real-time pose correction
   (MediaPipe BlazePose, React Native, FastAPI, Supabase). I owned deployments,
